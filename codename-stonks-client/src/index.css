@@ -1,13 +1,36 @@
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #f5f7fa;
   -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+#root {
+  min-height: 100vh;
+}
+
+/* Crypto price line item (rendered inside each dashboard card) */
+.crypto-price {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+  font-size: 1rem;
+}
+
+.crypto-price .coin-usd {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.crypto-price .coin-change.up {
+  color: #16a34a;
+}
+
+.crypto-price .coin-change.down {
+  color: #dc2626;
+}
+
+.crypto-price .coin-change.flat {
+  color: #6b7280;
 }
